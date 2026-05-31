@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Tuti ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ffd1dc,#fff0f5,#ffe4e1);
+overflow-x:hidden;
+color:#5a315d;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:5rem;
+color:#c46a9b;
+}
+
+.subtitle{
+font-size:1.3rem;
+margin-top:10px;
+}
+
+.crown{
+font-size:80px;
+animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+}
+
+.btn{
+margin-top:25px;
+padding:15px 30px;
+border:none;
+border-radius:50px;
+background:#d88ab5;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+max-width:900px;
+margin:auto;
+}
+
+.message{
+text-align:left;
+line-height:1.9;
+font-size:1rem;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.countdown{
+font-size:2rem;
+font-weight:bold;
+margin-top:20px;
+color:#c44d86;
+}
+
+.footer{
+padding:50px;
+text-align:center;
+font-size:1.2rem;
+}
+
+.flower{
+position:fixed;
+top:-20px;
+font-size:24px;
+animation:fall linear forwards;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+.music-btn{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#ff7eb6;
+color:white;
+border:none;
+padding:15px;
+border-radius:50%;
+cursor:pointer;
+font-size:20px;
+}
+
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+<source src="music/biru.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hero">
+
+<div class="crown">👑</div>
+
+<h1>Tuti Kilaswari</h1>
+
+<p class="subtitle">
+Selamat Ulang Tahun ke-22 Putri Kesayanganku ❤️
+</p>
+
+<button class="btn" onclick="showLetter()">
+Buka Pesan dari Iza 💌
+</button>
+
+</div>
+
+<div class="section" id="letter" style="display:none">
+
+<div class="card">
+
+<h2 style="margin-bottom:25px;">
+Untuk Tuti ❤️
+</h2>
+
+<div class="message">
+
+<p>
+Selamat ulang tahun yang ke-22, sayangku Tuti Kilaswari.
+</p>
+
+<br>
+
+<p>
+Hari ini adalah hari yang sangat spesial. Hari dimana seseorang yang begitu berarti dalam hidupku bertambah usia. Aku mungkin bukan orang yang paling pandai mengungkapkan perasaan melalui kata-kata, tetapi aku ingin kamu tahu bahwa kehadiranmu telah membawa begitu banyak kebahagiaan dalam hidupku.
+</p>
+
+<br>
+
+<p>
+Terima kasih karena sudah hadir. Terima kasih untuk setiap perhatian kecil yang sering kali tidak disadari orang lain. Terima kasih untuk setiap tawa, cerita, candaan, dan semua momen sederhana yang menjadi jauh lebih indah karena ada kamu di dalamnya.
+</p>
+
+<br>
+
+<p>
+Di usia yang ke-22 ini, aku berharap semua doa baik menghampirimu. Semoga kesehatan selalu menemanimu, kebahagiaan selalu menghampirimu, dan segala impian yang kamu perjuangkan perlahan menjadi kenyataan.
+</p>
+
+<br>
+
+<p>
+Aku berharap kamu tidak pernah kehilangan semangatmu. Tidak pernah kehilangan senyummu. Karena senyum itulah yang selalu berhasil membuat hariku terasa lebih baik.
+</p>
+
+<br>
+
+<p>
+Mungkin aku masih memiliki banyak kekurangan. Mungkin aku belum bisa menjadi sosok yang sempurna. Tetapi aku akan terus berusaha menjadi seseorang yang bisa membuatmu merasa dicintai, dihargai, dan didukung dalam setiap langkahmu.
+</p>
+
+<br>
+
+<p>
+Hari ini bukan hanya tentang bertambahnya angka usia. Hari ini adalah tentang merayakan semua hal baik yang ada dalam dirimu. Merayakan perempuan hebat yang aku kenal, yang terus tumbuh, terus belajar, dan terus menjadi alasan mengapa aku bersyukur setiap hari.
+</p>
+
+<br>
+
+<p>
+Dan sebelum halaman ini berakhir, aku ingin mengajakmu untuk membuat kenangan baru bersamaku...
+</p>
+
+<br>
+
+<p>
+Aku sudah menyiapkan sebuah malam yang sederhana namun spesial.
+</p>
+
+<br>
+
+<p>
+Jadi, Putri Kesayanganku...
+</p>
+
+<br>
+
+<p style="font-size:1.2rem;font-weight:bold;color:#c44d86;">
+Maukah kamu menemaniku dinner pada tanggal 5 nanti? ❤️
+</p>
+
+<br>
+
+<p>
+Dengan penuh cinta,
+</p>
+
+<p style="font-weight:bold;">
+Iza ❤️
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>📸 Kenangan Kita</h2>
+
+<p style="margin-top:10px;">
+Ganti foto-foto di bawah dengan foto kalian berdua
+</p>
+
+<div class="gallery">
+
+<img src="images/foto1.jpg">
+<img src="images/foto2.jpg">
+<img src="images/foto3.jpg">
+<img src="images/foto4.jpg">
+<img src="images/foto5.jpg">
+<img src="images/foto6.jpg">
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>⏳ Countdown Dinner Date</h2>
+
+<p style="margin-top:10px;">
+Menuju Dinner Bersama Iza ❤️
+</p>
+
+<div class="countdown" id="countdown"></div>
+
+</div>
+
+<div class="footer">
+
+👑 Happy Birthday Princess Tuti 👑
+
+<br><br>
+
+I Love You ❤️
+
+</div>
+
+<button class="music-btn" onclick="playMusic()">
+🎵
+</button>
+
+<script>
+
+function playMusic(){
+document.getElementById("bgMusic").play();
+}
+
+function showLetter(){
+document.getElementById("letter").style.display="block";
+document.getElementById("bgMusic").play();
+
+document.getElementById("letter")
+.scrollIntoView({
+behavior:"smooth"
+});
+}
+
+const targetDate = new Date("June 5, 2026 19:00:00").getTime();
+
+setInterval(()=>{
+
+const now = new Date().getTime();
+
+const distance = targetDate - now;
+
+const days = Math.floor(distance/(1000*60*60*24));
+const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+const seconds = Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("countdown").innerHTML =
+days+" Hari "+
+hours+" Jam "+
+minutes+" Menit "+
+seconds+" Detik";
+
+},1000);
+
+function createFlower(){
+
+const flower=document.createElement("div");
+
+flower.classList.add("flower");
+
+flower.innerHTML="🌸";
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.animationDuration=
+(Math.random()*5+5)+"s";
+
+document.body.appendChild(flower);
+
+setTimeout(()=>{
+flower.remove();
+},10000);
+
+}
+
+setInterval(createFlower,500);
+
+</script>
+
+</body>
+</html>
